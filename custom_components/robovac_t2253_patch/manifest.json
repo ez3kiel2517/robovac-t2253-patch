@@ -1,0 +1,12 @@
+{
+  "domain": "robovac_t2253_patch",
+  "name": "RoboVac T2253 Patch",
+  "codeowners": ["@ez3kiel2517"],
+  "config_flow": true,
+  "dependencies": [],
+  "documentation": "https://github.com/ez3kiel2517/robovac-t2253-patch",
+  "integration_type": "service",
+  "iot_class": "local_polling",
+  "requirements": [],
+  "version": "1.0.0"
+}
